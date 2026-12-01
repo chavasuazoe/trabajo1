@@ -1,0 +1,13 @@
+.fa-solid, .fa-brands { display: inline-block; }
+.fa-solid::before, .fa-brands::before { content: ""; display: inline-block; width: 1em; height: 1em; background: currentColor; mask: center / contain no-repeat; -webkit-mask: center / contain no-repeat; vertical-align: -0.125em; }
+.fa-facebook::before { mask-image: url("../img/icons/facebook.svg"); -webkit-mask-image: url("../img/icons/facebook.svg"); }
+.fa-instagram::before { mask-image: url("../img/icons/instagram.svg"); -webkit-mask-image: url("../img/icons/instagram.svg"); }
+.fa-tiktok::before { mask-image: url("../img/icons/tiktok.svg"); -webkit-mask-image: url("../img/icons/tiktok.svg"); }
+.fa-bag-shopping::before { mask-image: url("../img/icons/bag-shopping.svg"); -webkit-mask-image: url("../img/icons/bag-shopping.svg"); }
+.fa-cart-shopping::before { mask-image: url("../img/icons/cart-shopping.svg"); -webkit-mask-image: url("../img/icons/cart-shopping.svg"); }
+.fa-check::before { mask-image: url("../img/icons/check.svg"); -webkit-mask-image: url("../img/icons/check.svg"); }
+.fa-credit-card::before { mask-image: url("../img/icons/credit-card.svg"); -webkit-mask-image: url("../img/icons/credit-card.svg"); }
+.fa-envelope::before { mask-image: url("../img/icons/envelope.svg"); -webkit-mask-image: url("../img/icons/envelope.svg"); }
+.fa-envelope-open-text::before { mask-image: url("../img/icons/envelope-open-text.svg"); -webkit-mask-image: url("../img/icons/envelope-open-text.svg"); }
+.fa-plus::before { mask-image: url("../img/icons/plus.svg"); -webkit-mask-image: url("../img/icons/plus.svg"); }
+.fa-trash::before { mask-image: url("../img/icons/trash.svg"); -webkit-mask-image: url("../img/icons/trash.svg"); }
