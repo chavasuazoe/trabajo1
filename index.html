@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrbanStyle | Versiones PWA</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f5; color: #18181b; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    main { width: 100%; max-width: 800px; }
+    header { text-align: center; margin-bottom: 32px; }
+    h1 { font-size: 2.5rem; margin: 0 0 12px; }
+    p { line-height: 1.5; }
+    .versiones { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 18px; }
+    a { display: block; background: white; border: 1px solid #ddd; border-radius: 14px; padding: 24px; color: inherit; text-decoration: none; transition: .2s; }
+    a:hover, a:focus-visible { border-color: #18181b; transform: translateY(-3px); box-shadow: 0 6px 18px #0001; }
+    h2 { margin: 0 0 12px; }
+    .orientacion { font-size: .85rem; color: #52525b; }
+    .abrir { display: block; background: #18181b; color: white; text-align: center; padding: 12px; border-radius: 8px; margin-top: 20px; }
+    footer { text-align: center; color: #52525b; font-size: .85rem; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>UrbanStyle PWA</h1>
+      <p>Selecciona un modo de visualización.</p>
+    </header>
+    <nav class="versiones" aria-label="Versiones PWA">
+      <a href="./browser/">
+        <h2>01. Browser</h2>
+        <span class="orientacion">Orientation: any</span>
+        <p>Visualización en el navegador tradicional.</p>
+        <span class="abrir">Abrir aplicación →</span>
+      </a>
+      <a href="./minimal-ui/">
+        <h2>02. Minimal UI</h2>
+        <span class="orientacion">Orientation: portrait</span>
+        <p>Interfaz con controles de navegación mínimos.</p>
+        <span class="abrir">Abrir aplicación →</span>
+      </a>
+      <a href="./standalone/">
+        <h2>03. Standalone</h2>
+        <span class="orientacion">Orientation: portrait</span>
+        <p>Visualización como aplicación independiente.</p>
+        <span class="abrir">Abrir aplicación →</span>
+      </a>
+      <a href="./fullscreen/">
+        <h2>04. Fullscreen</h2>
+        <span class="orientacion">Orientation: landscape</span>
+        <p>Visualización en pantalla completa.</p>
+        <span class="abrir">Abrir aplicación →</span>
+      </a>
+    </nav>
+    <footer>UrbanStyle · Aplicaciones Web Progresivas</footer>
+  </main>
+</body>
+</html>
